@@ -92,11 +92,6 @@ Debian Jessie:
     deb http://lvserver.ugent.be/apt/debian jessie stable  
     deb-src http://lvserver.ugent.be/apt/debian jessie stable
 
-Ubuntu Precise 12.04:
-
-    deb [arch=amd64] http://lvserver.ugent.be/apt/ubuntu precise stable  
-    deb-src http://lvserver.ugent.be/apt/ubuntu precise stable
-
 Ubuntu Trusty 14.04:
 
     deb [arch=amd64] http://lvserver.ugent.be/apt/ubuntu trusty stable  
@@ -107,15 +102,20 @@ Ubuntu Xenial 16.04:
     deb [arch=amd64] http://lvserver.ugent.be/apt/ubuntu xenial stable
     deb-src http://lvserver.ugent.be/apt/ubuntu xenial stable
 
-Ubuntu Yakkety 16.10:
-
-    deb [arch=amd64] http://lvserver.ugent.be/apt/ubuntu yakkety stable
-    deb-src http://lvserver.ugent.be/apt/ubuntu yakkety stable
-
 Ubuntu Zesty 17.04:
 
     deb [arch=amd64] http://lvserver.ugent.be/apt/ubuntu zesty stable
     deb-src http://lvserver.ugent.be/apt/ubuntu zesty stable
+
+Ubuntu Artful 17.10:
+
+    deb [arch=amd64] http://lvserver.ugent.be/apt/ubuntu artful stable
+    deb-src http://lvserver.ugent.be/apt/ubuntu artful stable
+
+Ubuntu Bionic 18.04:
+
+    deb [arch=amd64] http://lvserver.ugent.be/apt/ubuntu bionic stable
+    deb-src http://lvserver.ugent.be/apt/ubuntu bionic stable
 
 When the sources.list file contains the correct download locations, update the apt cache by running:
 
@@ -138,5 +138,4 @@ The easiest way to install XRMC on Mac OS X is through [Homebrew](http://brew.sh
 If the XMI-MSIM plug-in is required, type the following command instead:
 
 > `brew install homebrew/science/xrmc --with-xmi-msim`
-
 
